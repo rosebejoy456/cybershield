@@ -1,0 +1,14 @@
+a[data-cybershield-risk],
+a[data-cybershield-risk] img {
+    outline: 3px dashed #b91c1c !important;
+    outline-offset: 2px !important;
+}
+
+a[data-cybershield-risk="high"],
+a[data-cybershield-risk="high"] img {
+    outline-style: solid !important;
+}
+
+a[data-cybershield-risk]:focus-visible {
+    box-shadow: 0 0 0 2px #38bdf8 !important;
+}
