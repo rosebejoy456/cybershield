@@ -25,7 +25,7 @@ Responsible for developing and maintaining the CyberShield Flask backend, includ
 - Scan history API implemented: `GET /api/history`.
 - Scan status update API implemented: `PUT /api/scan/<scan_id>/status`.
 - Prediction API implemented: `POST /api/predict`.
-- ML model status endpoint implemented: `GET /api/model/status`.
+- Model status endpoint implemented: `GET /api/model/status`.
 - URL validation implemented for HTTP and HTTPS URLs, hostname, port, whitespace and URL length.
 - URL feature extraction module created.
 - ML service structure implemented using Joblib and Pandas.
@@ -87,18 +87,21 @@ The encryption key and local database are not intended to be committed to GitHub
 ## 6. Dependencies and Integration
 
 **Member 1 – Browser Extension**
+
 - Agree on request and response formats.
 - Integrate the extension with the Flask prediction API.
 - Validate request identifiers and candidate sources.
 - Handle pending, failed and stale prediction responses.
 
 **Member 2 – Machine Learning**
+
 - Obtain the trained model artifact.
 - Confirm the feature extraction pipeline and feature order.
 - Agree on model version, risk thresholds and prediction response format.
 - Test inference compatibility with the backend.
 
 **Member 4 – Image Processing and Dashboard**
+
 - Agree on the history response format.
 - Coordinate authentication, consent and data-retention requirements.
 - Provide authorized access to stored scan history.
@@ -115,9 +118,9 @@ The encryption key and local database are not intended to be committed to GitHub
 
 ## 8. Git Status
 
-- Working branch: `feature/member-3-backend`
-- Latest recorded commit: `d8aaa84`
-- Branch was synchronized with its remote at the last status check.
+- Working branch: `feature/member-3-backend`.
+- Latest recorded commit: `9354e9e`.
+- Branch synchronized with its remote after the latest push.
 - `extension_local_backup/` remains an untracked local backup and must be preserved.
 
-**Overall status:** Backend foundation and initial encryption implementation completed. ML integration, access control, cross-member integration and final security testing remain in progress.
+**Overall status:** Backend foundation and initial encryption implementation completed. ML integration,access control, cross-member integration and final security testing remain in progress.
